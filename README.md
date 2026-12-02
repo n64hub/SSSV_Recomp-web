@@ -79,6 +79,26 @@ The original project renders a black world in this scene; the current build rend
 
 ## Changelog
 
+### Build 7.2 — 26 November 2026
+
+- Fixed old pixels lingering around the edges in Original aspect ratio. Full-screen background clears and fades now cover the entire rendered frame across levels and menus, replacing the earlier Take-Two-only workaround.
+- Herobrine removed Scott
+
+### Build 7.1 — 25 November 2026
+
+- I am very dumb - this was based on someone elses port and I got 'menu' items confused for the ingame menu, when it was really the friggin escape menu. It now has a proper settings for ingame menu in keyboard. I just wanted to be able to use my mouse to press A and B, and also use it for attacking.
+- Herobrine Added
+
+### Build 7 — 25 November 2026
+
+- Fixed stale Take-Two logo pixels around the edges in Original aspect mode.
+- Enabled the extended intro glass pattern in Original mode as well as Expand mode.
+- Added assignable mouse buttons to keyboard bindings. B defaults to Left Shift first and left click second.
+- Added Menu Inputs to keyboard bindings. Default secondary bindings: right click for Back and left click for Apply.
+- Game menus and pause use menu bindings before gameplay bindings, falling back to normal controls when a menu action is unbound. Keyboard, mouse and controller follow the same rule.
+- A and B advance past the title screen's Press Start prompt. A or the menu Apply binding (left click by default) skips startup logos and the new-game intro, preserving the intro's fade and dog-reveal transition.
+- Removed Herobrine.
+
 ### Build 6 — 7 November 2026
 
 - Fixed Linux startup crashes and black output by correcting generated runtime calls and the Clang patch calling convention.

@@ -14,6 +14,9 @@
 # upload whose buffer maps to nothing (a lost device); and a change of the web's own, the texture pack's database parsed
 # from char pointers, since this rt64's json 3.9 can't read unsigned char with Emscripten's libc++ (upstream moved to
 # 3.12).
+# RecompFrontend's profiles.cpp and controls page: the game's menu inputs read the bindings in get_n64_input_impl, which
+# the web's player_reads_profile and controller_player_has_keyboard come before, and its keyboard toggle redraws the
+# page (the menu sections are the device's), where the web first takes a multiplayer player's profile for the device.
 # merged from N64Recomp-browser ad923c9b1d519e3904c1fe5fb0f6386321711260
 rt64 CMakeLists.txt
 rt64 src/hle/rt64_framebuffer_manager.cpp
@@ -32,4 +35,6 @@ plume examples/cube/main.cpp own
 plume examples/triangle/main.cpp own
 N64ModernRuntime ultramodern/src/events.cpp
 N64ModernRuntime ultramodern/src/timer.cpp
+RecompFrontend recompinput/src/profiles.cpp
+RecompFrontend recompui/src/config/ui_config_page_controls.cpp
 RecompFrontend recompui/src/renderer/rt64_render_context.cpp

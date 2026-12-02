@@ -570,15 +570,15 @@ RECOMP_PATCH void draw_rectangle(Gfx** dl, s16 x0, s16 y0, s16 x1, s16 y1, u8 r,
     s16 draw_x0 = x0, draw_y0 = y0;
     s16 draw_x1 = x1, draw_y1 = y1;
 
-    if (expanded_widescreen) {
-        if (is_legacy_fullscreen_or_overscan_rect(x0, y0, x1, y1)) {
-            draw_x0 = 0; draw_y0 = 0;
-            draw_x1 = screen_w; draw_y1 = screen_h;
-        }
-        else if ((alpha >= 0xC0) && (r <= 8) && (g <= 8) && (b <= 8) &&
-                 is_legacy_overscan_border_rect(x0, y0, x1, y1)) {
-            return;
-        }
+    // Full-screen clears and fades must cover the whole rendered frame in
+    // Original as well as Expand mode. The N64's eight-pixel TV-safe inset
+    // otherwise leaves old model/star pixels alive outside the cleared area.
+    if (is_legacy_fullscreen_or_overscan_rect(x0, y0, x1, y1)) {
+        draw_x0 = 0; draw_y0 = 0;
+        draw_x1 = screen_w; draw_y1 = screen_h;
+    } else if (expanded_widescreen && (alpha >= 0xC0) && (r <= 8) && (g <= 8) && (b <= 8) &&
+               is_legacy_overscan_border_rect(x0, y0, x1, y1)) {
+        return;
     }
 
     gDPPipeSync((*dl)++);
