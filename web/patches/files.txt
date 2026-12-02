@@ -17,7 +17,7 @@
 # RecompFrontend's profiles.cpp and controls page: the game's menu inputs read the bindings in get_n64_input_impl, which
 # the web's player_reads_profile and controller_player_has_keyboard come before, and its keyboard toggle redraws the
 # page (the menu sections are the device's), where the web first takes a multiplayer player's profile for the device.
-# merged from N64Recomp-browser ad923c9b1d519e3904c1fe5fb0f6386321711260
+# merged from N64Recomp-browser 7c76f4c66203f1a1193a032aaac78023d0545b0d
 rt64 CMakeLists.txt
 rt64 src/hle/rt64_framebuffer_manager.cpp
 rt64 src/hle/rt64_framebuffer_manager.h
