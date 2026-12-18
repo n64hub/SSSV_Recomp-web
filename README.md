@@ -1,9 +1,11 @@
 > [!WARNING]
-> **This is n64hub/SSSV_Recomp-web, a fork, not SSSV_Recomp.** Its `main` branch builds the game into a web page
-> (WebGPU, through [N64Recomp-browser](https://github.com/n64hub/N64Recomp-browser)) as well as the desktop build, and
-> everything on that branch past upstream's commits was written by AI (Claude). It is not made, endorsed or supported
-> by [SSSV_Recomp](https://github.com/scottjco/SSSV_Recomp)'s authors: nothing here is offered upstream, and please
-> don't take issues with this fork to them. Building the page: [BUILDING.md](BUILDING.md).
+> **This is n64hub/SSSV_Recomp-web, a fork, not SpaceStationSiliconValley-PCPort.** Its `main` branch builds the game
+> into a web page (WebGPU, through [N64Recomp-browser](https://github.com/n64hub/N64Recomp-browser)) as well as the
+> desktop build, and everything on that branch past upstream's commits was written by AI (Claude). It is not made,
+> endorsed or supported by
+> [SpaceStationSiliconValley-PCPort](https://github.com/ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort)'s
+> authors: nothing here is offered upstream, and please don't take issues with this fork to them. Building the page:
+> [BUILDING.md](BUILDING.md).
 >
 > This port is here to build out and test N64Recomp-browser's web support on another game than the ones it was written
 > for: what it turns up is fixed there where it can be, so every recomp's page gets the fix.
